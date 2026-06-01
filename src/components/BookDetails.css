@@ -1,0 +1,142 @@
+.book-details-panel {
+  margin-top: 24px;
+}
+
+.details-content {
+  display: flex;
+  gap: 20px;
+}
+
+.details-cover-container {
+  width: 120px;
+  height: 180px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  background: #1f2937;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.details-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details-cover-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  background: linear-gradient(135deg, #1f2937, #111827);
+}
+
+.details-info-section {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.details-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.details-author {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.details-author span {
+  color: var(--accent-purple);
+  font-weight: 500;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.details-grid-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.grid-value {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lang-value {
+  color: var(--accent-teal);
+}
+
+/* Language Analysis Box */
+.details-language-analysis {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.analysis-heading {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.analysis-text {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.analysis-text.loading {
+  color: var(--text-secondary);
+}
+
+.analysis-text.warning {
+  color: #fb7185; /* light red/pink */
+}
+
+.analysis-text.success {
+  color: var(--accent-teal);
+}
+
+.analysis-text strong {
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .details-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .details-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
